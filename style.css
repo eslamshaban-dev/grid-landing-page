@@ -16,7 +16,7 @@ html {
 }
 
 body {
-  min-height: 100vh;
+  min-height: 100svh;
   display: flex;
   flex-direction: column;
   background-color: #2854fd;
@@ -239,7 +239,6 @@ main {
 
 .stat-card:hover {
   background-color: hsl(228, 100%, 60%);
-  cursor: pointer;
 }
 
 @media (min-width: 1024px) {
