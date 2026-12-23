@@ -30,7 +30,6 @@ This is a solution to the [Grid landing page challenge on Frontend Mentor](https
 ### Built with
 
 - Semantic HTML5 markup
-- CSS custom properties
 - CSS Grid
 - Flexbox
 - Mobile-first workflow
