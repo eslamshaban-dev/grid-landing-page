@@ -11,7 +11,6 @@ This is a solution to the [Grid landing page challenge on Frontend Mentor](https
   - [Built with](#built-with)
   - [What I learned](#what-i-learned)
   - [Continued development](#continued-development)
-  - [AI Collaboration](#ai-collaboration)
 - [Author](#author)
 
 ## Overview
@@ -73,12 +72,6 @@ the hidden links could still be reached with the Tab key.
 
 I want to write JavaScript features like this menu by myself,
 and keep practicing CSS Grid layouts.
-
-### AI Collaboration
-
-I built the page layout myself. Then I used Claude to review it.
-Claude wrote the menu (HTML, CSS and JavaScript) and explained it to me
-part by part, so I understand how it works.
 
 ## Author
 
