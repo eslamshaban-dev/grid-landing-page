@@ -1,3 +1,10 @@
+:root {
+  --blue: #2854fd;
+  --blue-light: hsl(228, 100%, 60%);
+  --line: rgba(255, 255, 255, 0.232);
+  --overlay: hsla(0, 0%, 0%, 0.25);
+}
+
 @font-face {
   font-family: "Inter";
   src: url("./assets/fonts/inter/inter-variable.ttf");
@@ -24,15 +31,12 @@ body {
   font-family: "Inter", sans-serif;
 }
 
-/* Header */
-
 .header {
   position: relative;
   z-index: 10;
   background-color: #2854fd;
   border-bottom: 1px solid rgba(255, 255, 255, 0.232);
 }
-/* Menu */
 
 .nav-list {
   position: absolute;
@@ -49,10 +53,11 @@ body {
   list-style: none;
   background-color: #2854fd;
 
-  /* Hidden by default */
   opacity: 0;
   visibility: hidden;
-  transition: all 0.3s;
+  transition:
+    opacity 0.3s,
+    visibility 0.3s;
 }
 
 .nav-link:link,
@@ -69,7 +74,6 @@ body {
   visibility: visible;
 }
 
-/* Dark overlay behind the menu */
 body {
   position: relative;
 }
@@ -83,7 +87,12 @@ body::before {
 
   opacity: 0;
   visibility: hidden;
-  transition: all 0.3s;
+  transition:
+    opacity 0.3s,
+    visibility 0.3s;
+}
+body.nav-open {
+  cursor: pointer;
 }
 
 body.nav-open::before {
@@ -96,7 +105,7 @@ body.nav-open::before {
     left: auto;
     right: 0;
     width: 39.6rem;
-    min-height: calc(100vh - 100%);
+    min-height: calc(100svh - 100%);
     padding: 4.8rem;
     align-items: flex-end;
   }
@@ -133,6 +142,11 @@ body.nav-open::before {
 }
 .menu-btn {
   display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 4.4rem;
+  height: 4.4rem;
+  margin: -1rem;
   background-color: transparent;
   border: none;
   cursor: pointer;
@@ -162,8 +176,6 @@ body.nav-open::before {
   outline-offset: 4px;
 }
 
-/* Main */
-
 main {
   flex: 1;
 }
@@ -174,8 +186,6 @@ main {
     grid-template-columns: 45fr 55fr;
   }
 }
-
-/* Hero Section */
 
 .hero-section {
   padding: 4.8rem 3.2rem;
@@ -212,8 +222,6 @@ main {
   line-height: 1.6;
   max-width: 39rem;
 }
-
-/* Second Section */
 
 @media (min-width: 1024px) {
   .second-section {
@@ -274,8 +282,6 @@ main {
   font-size: 1.4rem;
   font-weight: 400;
 }
-
-/* Footer */
 
 .footer-section {
   padding: 2.4rem;
