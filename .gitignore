@@ -40,10 +40,6 @@ npm-debug.log*
 Thumbs.db
 # Frontend Mentor starter files
 design/
-AGENTS.md
-CLAUDE.md
-
-# Frontend Mentor starter files
-design/
-AGENTS.md
-CLAUDE.md
+*.md
+!README.md
+!style-guide.md
