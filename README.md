@@ -72,7 +72,7 @@ the hidden links could still be reached with the Tab key.
 
 ### Continued development
 
-I want to write JavaScript features like this menu by myself,
+I want to build more small features with JavaScript, like tabs and a modal,
 and keep practicing CSS Grid layouts.
 
 ## Author
