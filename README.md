@@ -56,7 +56,9 @@ function toggleMenu() {
 .nav-list {
   opacity: 0;
   visibility: hidden;
-  transition: all 0.3s;
+  transition:
+    opacity 0.3s,
+    visibility 0.3s;
 }
 
 .nav-open .nav-list {
